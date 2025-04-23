@@ -4,6 +4,7 @@ import BookingCard from './BookingCard';
 import { Link } from 'react-router';
 import ConeChart from './ConeChart';
 
+
 const MyBooKing = () => {
   const [displayDoctors, setDisplayDoctors] = useState([]);
 
@@ -56,7 +57,7 @@ const MyBooKing = () => {
             </p>
             <Link to="/">
               <button className="px-6 py-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition mt-4">
-                Back to Home
+                Book an Appointment
               </button>
             </Link>
           </div>
