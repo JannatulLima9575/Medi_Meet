@@ -14,7 +14,7 @@ export const router = createBrowserRouter([
     Component: MainLayout,
     hydrateFallbackElement: (
       <div className="flex items-center justify-center w-full h-screen">
-        <span className="loading loading-spinner loading-xl"></span>
+        <span className="loading loading-spinner loading-xl">Loading...</span>
       </div>
     ),  
     errorElement: <ErrorPage />,  

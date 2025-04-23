@@ -16,7 +16,7 @@ const BestServices = () => {
                 <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 my-10'>
                     {/* card-1  */}
                     <div className='bg-white p-5 rounded-md space-y-3 text-center'>
-                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/2Y0Nh7R8/fi-3160069.png' alt="" />
+                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/DPB5K80f/fi-15536380.png' alt="" />
                         <CountUp
                             className='text-3xl md:text-4xl font-bold'
                             end={199}
@@ -28,7 +28,7 @@ const BestServices = () => {
                     </div>
                     {/* card-2  */}
                     <div className='bg-white p-5 rounded-md space-y-3 text-center'>
-                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/hRVjcPRr/fi-2854545.png' alt="" />
+                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/yFy7dbFZ/fi-7804340.png' alt="" />
                         <CountUp
                             className='text-3xl md:text-4xl font-bold'
                             end={467}
@@ -40,7 +40,7 @@ const BestServices = () => {
                     </div>
                     {/* card-3  */}
                     <div className='bg-white p-5 rounded-md space-y-3 text-center'>
-                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/yFy7dbFZ/fi-7804340.png' alt="" />
+                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/hRVjcPRr/fi-2854545.png' alt="" />
                         <CountUp
                             className='text-3xl md:text-4xl font-bold'
                             end={1900}
@@ -52,7 +52,7 @@ const BestServices = () => {
                     </div>
                     {/* card-4  */}
                     <div className='bg-white p-5 rounded-md space-y-3 text-center'>
-                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/DPB5K80f/fi-15536380.png' alt="" />
+                        <img className='w-10 mx-auto' src='https://i.ibb.co.com/2Y0Nh7R8/fi-3160069.png' alt="" />
                         <CountUp
                             className='text-3xl md:text-4xl font-bold'
                             end={300}

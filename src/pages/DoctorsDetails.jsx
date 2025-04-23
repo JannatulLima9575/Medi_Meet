@@ -64,7 +64,7 @@ const DoctorsDetails = () => {
                 <h2 className="text-2xl font-semibold text-center mb-3">Doctor’s Profile Details</h2>
                 <p className="text-center text-gray-500 mb-8">
                     We are dedicated to providing the best healthcare services to ensure your well-being.
-                    Consult with experienced doctors and take the right step towards a healthier life.
+                    Consult with experienced doctors and take the right step <br /> towards a healthier life.
                     Your health is our top priority.
                 </p>
             </div>

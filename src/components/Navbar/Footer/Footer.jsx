@@ -1,19 +1,19 @@
 import { NavLink } from "react-router";
-import { FaFacebook, FaInstagram, FaYoutube } from "react-icons/fa";
+import { FaFacebook, FaInstagram, FaYoutube, FaLinkedin } from "react-icons/fa";
 
 const Footer = () => {
   return (
     <footer className="bg-gray-100 py-8 px-4 sm:px-6 lg:px-10">
       {/* Logo */}
-      <div className="flex flex-col sm:flex-row items-center justify-center mb-6 space-y-2 sm:space-y-0 sm:space-x-2">
-        <div className="w-8 h-8 bg-blue-600 flex items-center justify-center rounded-full">
-          <span className="text-white text-xl font-bold">+</span>
+      <div className="flex flex-col sm:flex-row items-center justify-center mb-8 space-y-2 sm:space-y-0 sm:space-x-2">
+        <div className="w-8 h-8 flex items-center justify-center rounded-full">
+          <span className="text-white text-xl font-bold"><img src="/src/assets/image.png" alt="" /></span>
         </div>
-        <h1 className="font-bold text-lg">Phudu</h1>
+        <h1 className="font-bold text-lg">MediMeet</h1>
       </div>
 
       {/* Navigation Links */}
-      <div className="flex flex-wrap justify-center gap-4 sm:gap-6 mb-6 text-gray-700 text-sm sm:text-base">
+      <div className="flex flex-wrap justify-center gap-6 sm:gap-6 mb-6 text-gray-700 text-sm sm:text-base">
         <NavLink 
           to="/" 
           className={({ isActive }) => 
@@ -60,6 +60,9 @@ const Footer = () => {
         </a>
         <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
           <FaYoutube className="hover:text-red-600" />
+        </a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+          <FaLinkedin className="hover:text-red-600" />
         </a>
       </div>
     </footer>

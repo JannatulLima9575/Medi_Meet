@@ -28,6 +28,8 @@ const DoctorCard = ({ doctor }) => {
       <h3 className="text-lg font-semibold text-gray-800 mb-1">{name}</h3>
       <p className="text-sm text-gray-600 mb-2">{education}</p>
 
+      <div className="border border-dotted border-gray-300 w-11/12 sm:w-3/4 mx-auto mb-4 mt-4"></div>
+      
       <p className="flex items-center text-sm text-gray-500 mb-4">
         <svg
           className="w-4 h-4 mr-1"

@@ -6,7 +6,7 @@ const ErrorPage = () => {
     return (
         <div>
             <Navbar></Navbar>
-            <div className="max-w-md w-full p-6 bg-white rounded-xl shadow-lg mt-20 mx-auto">
+            <div className="max-w-md justify-center items-center w-full p-6 bg-white rounded-xl shadow-md mt-20 mx-auto">
                 <h1 className="text-4xl font-bold text-red-500 mb-4">404 - Page Not Found</h1>
                 <p className="text-xl text-gray-600 mb-6">
                     Oops! The page you're looking for doesn't exist. Please check the URL or return to the homepage.

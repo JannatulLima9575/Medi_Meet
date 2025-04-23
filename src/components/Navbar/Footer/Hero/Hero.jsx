@@ -7,15 +7,15 @@ const Hero = ({handleSearch}) => {
     //    console.log(searchText)
 
     return (
-<div className="flex justify-center items-center min-h-screen bg-gradient-to-b from-gray-100 to-white p-4">
-    <div className="w-full max-w-6xl rounded-2xl border border-white/100 bg-white/5 p-10 mt-10">
+<div className="flex justify-center items-center min-h-screen bg-gradient-to-b from-gray-100 to-white p-4 md:pt-0">
+    <div className="w-full max-w-7xl rounded-2xl border border-white/100 bg-white/5 p-10">
 <div className="text-center">
-    <h1 className="md:text-xs lg:text-7xl font-thin text-gray-800">
-        Dependable Care, Backed by Trusted <br /> Professionals.
+    <h1 className="md:text-xs lg:text-7xl text-gray-800 font-bold">
+        Dependable Care, Backed by Trusted Professionals.
     </h1>
     <p className="py-6 text-gray-600">
         Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. 
-        Whether it's a <br /> routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.
+        Whether it's a <br />routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.
     </p>
 
     <form 
@@ -41,13 +41,13 @@ const Hero = ({handleSearch}) => {
 
     <div className="flex flex-col md:flex-row justify-center items-center gap-5 mt-10">
         <img 
-            className="w-64 h-64 object-cover rounded-lg" 
+            className="w-120 h-64 object-cover rounded-lg" 
             src="https://i.ibb.co/qYgNvybR/banner-1-img.png" 
             alt="Banner" 
         />
         <img 
-            className="w-64 h-64 object-cover rounded-lg" 
-            src="https://i.ibb.co/fVWWD71g/about-img.png" 
+            className="w-120 h-64 object-cover rounded-lg" 
+            src="/src/assets/hero.png" 
             alt="Banner" 
         />
     </div>

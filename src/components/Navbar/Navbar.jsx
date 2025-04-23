@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router";
 
+
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -10,10 +11,10 @@ const Navbar = () => {
         <div className="flex justify-between h-16 items-center">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <div className="w-8 h-8 bg-blue-600 flex items-center justify-center rounded-full">
-              <span className="text-white text-xl font-bold">+</span>
+            <div className="w-8 h-8 flex items-center justify-center rounded-full">
+              <span className="text-white text-xl font-bold"><img src="/src/assets/image.png" alt="" /></span>
             </div>
-            <h1 className="font-bold text-lg">Phudu</h1>
+            <h1 className="font-bold text-lg">MediMeet</h1>
           </div>
 
           {/* Desktop Menu */}

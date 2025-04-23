@@ -23,7 +23,10 @@ const DoctorsContainer = ({doctors}) => {
     return (
         <div>
            <div className='py-12'>
-
+            <div className='text-center mb-8'>
+            <h1 className='md:text-xs lg:text-5xl text-gray-800 font-medium'>Our Best Doctors</h1>
+            <p className='py-6 text-gray-600'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a <br />routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.</p>
+            </div>
             <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8'>
 
          {
@@ -39,7 +42,7 @@ const DoctorsContainer = ({doctors}) => {
                 if(showAll) window.scrollTo(0, 400)
              }}
             
-            className="btn btn-primary">{showAll?'Show Less':'Show All'}</button>
+            className="btn rounded-full btn-primary">{showAll?'Show Less':'View All Doctors'}</button>
             </div> 
         </div>
     );
