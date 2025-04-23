@@ -1,17 +1,14 @@
-import './App.css'
-import Navbar from './components/Header/Navbar';
-import { Outlet } from 'react-router';
-import Footer from './components/Footer/Footer';
+
+import './App.css';
 
 function App() {
+ 
 
   return (
     <>
-      <Navbar></Navbar>
-      <Outlet></Outlet>
-      <Footer></Footer>
+      <h1>hii</h1>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
