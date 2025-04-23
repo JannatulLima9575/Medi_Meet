@@ -1,10 +1,15 @@
 import './App.css'
+import Navbar from './components/Header/Navbar';
+import { Outlet } from 'react-router';
+import Footer from './components/Footer/Footer';
 
 function App() {
 
   return (
     <>
-      <h1>Vite + React</h1>
+      <Navbar></Navbar>
+      <Outlet></Outlet>
+      <Footer></Footer>
     </>
   )
 }
