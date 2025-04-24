@@ -3,10 +3,11 @@ import {
 } from "react-router";
 import Home from "../Pages/Home";
 import MainLayout from "../Layouts/MainLayout";
-import MyBooKing from "../Pages/MyBooKing";
+// import MyBooKing from "../Pages/MyBooKing";
 import DoctorsDetails from "../Pages/DoctorsDetails";
 import ErrorPage from "../Pages/ErrorPage";
 import Blogs from "../Pages/Blogs";
+import MyBooKing from "../pages/MyBooKing";
 
 export const router = createBrowserRouter([
   {
@@ -14,7 +15,7 @@ export const router = createBrowserRouter([
     Component: MainLayout,
     hydrateFallbackElement: (
       <div className="flex items-center justify-center w-full h-screen">
-        <span className="loading loading-spinner loading-xl">Loading...</span>
+        <span className="loading loading-spinner loading-xl"></span>
       </div>
     ),  
     errorElement: <ErrorPage />,  

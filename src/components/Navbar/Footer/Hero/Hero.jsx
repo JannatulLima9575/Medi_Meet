@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import bannerImage from '../../../../assets/hero.png'
 
 const Hero = ({handleSearch}) => {
 
@@ -26,7 +27,7 @@ const Hero = ({handleSearch}) => {
     }}
     className="md:flex items-center justify-center gap-2"> 
         <input
-           value={searchText}
+            value={searchText}
             onChange={e=>setSearchText(e.target.value)}
             className="md:w-3/6 p-2 bg-white border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-300 rounded"
             type="text"
@@ -47,7 +48,7 @@ const Hero = ({handleSearch}) => {
         />
         <img 
             className="w-120 h-64 object-cover rounded-lg" 
-            src="/src/assets/hero.png" 
+            src={bannerImage} 
             alt="Banner" 
         />
     </div>
